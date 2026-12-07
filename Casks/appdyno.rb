@@ -1,6 +1,6 @@
 cask "appdyno" do
-  version "1.5.1"
-  sha256 "5ab37d704b76bfe1668900df821ed2146b911d16ea025e483a087ca72492daab"
+  version "1.5.2"
+  sha256 "581806564b294cf32ada4630afceef5540a0b571234283c0c072ba036d262ca2"
 
   url "https://github.com/fatihcimen/appdyno/releases/download/v#{version}/Appdyno-#{version}-arm64.dmg"
   name "Appdyno"
